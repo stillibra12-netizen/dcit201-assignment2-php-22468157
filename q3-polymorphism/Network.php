@@ -1,0 +1,11 @@
+<?php
+declare(strict_types=1);
+
+// Name: IBRAHIM LAWAL | Student ID: 22468157 | Question 3
+
+enum Network: string
+{
+    case MTN = 'MTN';
+    case Telecel = 'Telecel';
+    case AirtelTigo = 'AirtelTigo';
+}
